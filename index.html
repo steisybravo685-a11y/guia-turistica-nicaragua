@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Turística de Nicaragua</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="app">
+
+    <!-- ===================================================== -->
+    <!-- 1. BIENVENIDA -->
+    <!-- ===================================================== -->
+
+    <section class="pantalla bienvenida activa" id="pantallaBienvenida">
+
+        <div class="logo-container">
+            <img src="imagenes/logo.png" alt="Guía Turística de Nicaragua" class="logo">
+        </div>
+
+        <p class="mini-titulo">DESCUBRE NICARAGUA</p>
+
+        <h1 class="titulo-principal">
+            GUÍA TURÍSTICA
+            <span>DE NICARAGUA</span>
+        </h1>
+
+        <p class="frase">
+            Explora. Descubre. Vive Nicaragua.
+        </p>
+
+        <button class="boton-principal" id="btnComenzar">
+            COMENZAR
+        </button>
+
+    </section>
+
+
+    <!-- ===================================================== -->
+    <!-- 2. LOGIN -->
+    <!-- ===================================================== -->
+
+    <section class="pantalla pantalla-formulario" id="pantallaLogin">
+
+        <button class="boton-volver" id="btnVolverBienvenida">
+            ←
+        </button>
+
+        <div class="logo-formulario">
+            <img src="imagenes/logo.png" alt="Logo">
+        </div>
+
+        <h2 class="titulo-pantalla">
+            Bienvenido
+        </h2>
+
+        <p class="subtitulo">
+            Inicia sesión para comenzar a explorar Nicaragua.
+        </p>
+
+        <form id="formLogin">
+
+            <div class="grupo-formulario">
+
+                <label for="correoLogin">
+                    Correo electrónico
+                </label>
+
+                <input
+                    type="email"
+                    id="correoLogin"
+                    placeholder="ejemplo@correo.com"
+                    required
+                >
+
+            </div>
+
+            <div class="grupo-formulario">
+
+                <label for="contrasenaLogin">
+                    Contraseña
+                </label>
+
+                <div class="campo-password">
+
+                    <input
+                        type="password"
+                        id="contrasenaLogin"
+                        placeholder="Ingresa tu contraseña"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        class="ver-password"
+                        data-campo="contrasenaLogin"
+                    >
+                        Ver
+                    </button>
+
+                </div>
+
+            </div>
+
+            <button class="boton-principal" type="submit">
+                INICIAR SESIÓN
+            </button>
+
+        </form>
+
+        <div class="enlace-cuenta">
+
+            <span>¿No tienes una cuenta?</span>
+
+            <button id="btnCrearCuenta">
+                Crear cuenta
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ===================================================== -->
+    <!-- 3. REGISTRO -->
+    <!-- ===================================================== -->
+
+    <section class="pantalla pantalla-formulario" id="pantallaRegistro">
+
+        <button class="boton-volver" id="btnVolverLogin">
+            ←
+        </button>
+
+        <div class="logo-formulario logo-registro">
+            <img src="imagenes/logo.png" alt="Logo">
+        </div>
+
+        <h2 class="titulo-pantalla">
+            Crear cuenta
+        </h2>
+
+        <p class="subtitulo">
+            Regístrate para guardar tus lugares favoritos.
+        </p>
+
+        <form id="formRegistro">
+
+            <div class="grupo-formulario">
+
+                <label for="nombreRegistro">
+                    Nombre completo
+                </label>
+
+                <input
+                    type="text"
+                    id="nombreRegistro"
+                    placeholder="Ej. María López"
+                    required
+                >
+
+            </div>
+
+            <div class="grupo-formulario">
+
+                <label for="correoRegistro">
+                    Correo electrónico
+                </label>
+
+                <input
+                    type="email"
+                    id="correoRegistro"
+                    placeholder="ejemplo@correo.com"
+                    required
+                >
+
+            </div>
+
+            <div class="grupo-formulario">
+
+                <label for="contrasenaRegistro">
+                    Contraseña
+                </label>
+
+                <div class="campo-password">
+
+                    <input
+                        type="password"
+                        id="contrasenaRegistro"
+                        placeholder="Mínimo 6 caracteres"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        class="ver-password"
+                        data-campo="contrasenaRegistro"
+                    >
+                        Ver
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="grupo-formulario">
+
+                <label for="confirmarContrasena">
+                    Confirmar contraseña
+                </label>
+
+                <div class="campo-password">
+
+                    <input
+                        type="password"
+                        id="confirmarContrasena"
+                        placeholder="Repite tu contraseña"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        class="ver-password"
+                        data-campo="confirmarContrasena"
+                    >
+                        Ver
+                    </button>
+
+                </div>
+
+            </div>
+
+            <button class="boton-principal" type="submit">
+                REGISTRARME
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- ===================================================== -->
+    <!-- 4. INICIO -->
+    <!-- ===================================================== -->
+
+    <section class="pantalla pantalla-app" id="pantallaInicio">
+
+        <header class="header-inicio">
+
+            <div>
+
+                <p class="saludo">
+                    ¡Hola!
+                </p>
+
+                <h2 id="nombreInicio">
+                    Visitante
+                </h2>
+
+                <p class="texto-secundario">
+                    ¿Qué descubriremos hoy?
+                </p>
+
+            </div>
+
+            <button class="avatar" id="btnAvatar">
+                <span id="inicialInicio">V</span>
+            </button>
+
+        </header>
+
+
+        <div class="buscador">
+
+            <span>🔍</span>
+
+            <input
+                type="text"
+                id="buscadorInicio"
+                placeholder="¿Qué lugar quieres conocer?"
+            >
+
+        </div>
+
+
+        <div class="hero">
+
+            <div class="hero-texto">
+
+                <span class="hero-etiqueta">
+                    DESTINO DESTACADO
+                </span>
+
+                <h2>
+                    Descubre la magia de Nicaragua
+                </h2>
+
+                <p>
+                    Volcanes, ciudades coloniales, playas y reservas naturales.
+                </p>
+
+                <button id="btnHeroExplorar">
+                    Explorar destinos
+                </button>
+
+            </div>
+
+            <div class="hero-icono">
+                🌋
+            </div>
+
+        </div>
+
+
+        <div class="titulo-seccion">
+
+            <div>
+                <span>DESCUBRE</span>
+                <h3>Categorías</h3>
+            </div>
+
+            <button id="btnTodasCategorias">
+                Ver todas
+            </button>
+
+        </div>
+
+
+        <div class="categorias">
+
+            <button class="categoria-inicio" data-categoria="Playas">
+                <span>🏖️</span>
+                <small>Playas</small>
+            </button>
+
+            <button class="categoria-inicio" data-categoria="Volcanes">
+                <span>🌋</span>
+                <small>Volcanes</small>
+            </button>
+
+            <button class="categoria-inicio" data-categoria="Naturaleza">
+                <span>🌿</span>
+                <small>Naturaleza</small>
+            </button>
+
+            <button class="categoria-inicio" data-categoria="Ciudades">
+                <span>🏛️</span>
+                <small>Ciudades</small>
+            </button>
+
+            <button class="categoria-inicio" data-categoria="Cultura">
+                <span>🎭</span>
+                <small>Cultura</small>
+            </button>
+
+            <button class="categoria-inicio" data-categoria="Islas">
+                <span>🏝️</span>
+                <small>Islas</small>
+            </button>
+
+        </div>
+
+
+        <div class="titulo-seccion">
+
+            <div>
+                <span>PARA TI</span>
+                <h3>Destinos recomendados</h3>
+            </div>
+
+            <button id="btnVerTodos">
+                Ver todos
+            </button>
+
+        </div>
+
+
+        <div id="destinosInicio" class="lista-destinos">
+        </div>
+
+        <div class="espacio-menu"></div>
+
+        <nav class="menu-inferior">
+
+            <button class="menu-item activo" data-ir="inicio">
+                <span>🏠</span>
+                <small>Inicio</small>
+            </button>
+
+            <button class="menu-item" data-ir="explorar">
+                <span>🔍</span>
+                <small>Explorar</small>
+            </button>
+
+            <button class="menu-item" data-ir="favoritos">
+                <span>♡</span>
+                <small>Favoritos</small>
+            </button>
+
+            <button class="menu-item" data-ir="perfil">
+                <span>👤</span>
+                <small>Perfil</small>
+            </button>
+
+        </nav>
+
+    </section>
+
+
+    <!-- ===================================================== -->
+    <!-- 5. EXPLORAR -->
+    <!-- ===================================================== -->
+
+    <section class="pantalla pantalla-app" id="pantallaExplorar">
+
+        <header class="encabezado-simple">
+
+            <div>
+
+                <p class="etiqueta-verde">
+                    NICARAGUA
+                </p>
+
+                <h2>
+                    Explorar
+                </h2>
+
+                <p>
+                    Encuentra tu próximo destino.
+                </p>
+
+            </div>
+
+            <div class="icono-header">
+                🗺️
+            </div>
+
+        </header>
+
+
+        <div class="buscador">
+
+            <span>🔍</span>
+
+            <input
+                type="text"
+                id="buscadorExplorar"
+                placeholder="Buscar destino o categoría"
+            >
+
+        </div>
+
+
+        <div class="filtros-horizontal">
+
+            <button class="filtro activo" data-filtro="Todos">
+                Todos
+            </button>
+
+            <button class="filtro" data-filtro="Playas">
+                Playas
+            </button>
+
+            <button class="filtro" data-filtro="Volcanes">
+                Volcanes
+            </button>
+
+            <button class="filtro" data-filtro="Naturaleza">
+                Naturaleza
+            </button>
+
+            <button class="filtro" data-filtro="Ciudades">
+                Ciudades
+            </button>
+
+            <button class="filtro" data-filtro="Cultura">
+                Cultura
+            </button>
+
+            <button class="filtro" data-filtro="Islas">
+                Islas
+            </button>
+
+        </div>
+
+
+        <div class="resultado-explorar">
+
+            <strong id="cantidadResultados">
+                10 destinos
+            </strong>
+
+            <span>
+                disponibles
+            </span>
+
+        </div>
+
+
+        <div
+            id="destinosExplorar"
+            class="lista-destinos"
+        >
+        </div>
+
+
+        <div
+            class="sin-resultados"
+            id="sinResultadosExplorar"
+        >
+            <span>🔎</span>
+
+            <h3>
+                No encontramos resultados
+            </h3>
+
+            <p>
+                Intenta buscar otro destino o categoría.
+            </p>
+        </div>
+
+
+        <div class="espacio-menu"></div>
+
+
+        <nav class="menu-inferior">
+
+            <button class="menu-item" data-ir="inicio">
+                <span>🏠</span>
+                <small>Inicio</small>
+            </button>
+
+            <button class="menu-item activo" data-ir="explorar">
+                <span>🔍</span>
+                <small>Explorar</small>
+            </button>
+
+            <button class="menu-item" data-ir="favoritos">
+                <span>♡</span>
+                <small>Favoritos</small>
+            </button>
+
+            <button class="menu-item" data-ir="perfil">
+                <span>👤</span>
+                <small>Perfil</small>
+            </button>
+
+        </nav>
+
+    </section>
+
+
+    <!-- ===================================================== -->
+    <!-- 6. DETALLE -->
+    <!-- ===================================================== -->
+
+    <section class="pantalla detalle" id="pantallaDetalle">
+
+        <div class="detalle-portada" id="detallePortada">
+
+            <button class="boton-flotante izquierda" id="btnVolverDetalle">
+                ←
+            </button>
+
+            <button class="boton-flotante derecha" id="btnFavoritoDetalle">
+                ♡
+            </button>
+
+            <div class="detalle-emoji" id="detalleEmoji">
+                🌋
+            </div>
+
+        </div>
+
+
+        <div class="detalle-contenido">
+
+            <span class="etiqueta-verde" id="detalleCategoria">
+            </span>
+
+            <h1 id="detalleNombre">
+            </h1>
+
+            <p class="detalle-ubicacion" id="detalleUbicacion">
+            </p>
+
+
+            <h3>
+                Acerca del destino
+            </h3>
+
+            <p class="detalle-descripcion" id="detalleDescripcion">
+            </p>
+
+
+            <div class="detalle-datos">
+
+                <div class="dato">
+
+                    <span>🕐</span>
+
+                    <div>
+                        <small>Horario</small>
+                        <strong id="detalleHorario"></strong>
+                    </div>
+
+                </div>
+
+                <div class="dato">
+
+                    <span>🎟️</span>
+
+                    <div>
+                        <small>Entrada</small>
+                        <strong id="detallePrecio"></strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="recomendacion">
+
+                <span>💡</span>
+
+                <div>
+                    <strong>Recomendación</strong>
+                    <p id="detalleRecomendacion"></p>
+                </div>
+
+            </div>
+
+
+            <button class="boton-mapa" id="btnMapa">
+                📍 VER UBICACIÓN EN EL MAPA
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ===================================================== -->
+    <!-- 7. FAVORITOS -->
+    <!-- ===================================================== -->
+
+    <section class="pantalla pantalla-app" id="pantallaFavoritos">
+
+        <header class="encabezado-simple">
+
+            <div>
+
+                <p class="etiqueta-verde">
+                    MIS LUGARES
+                </p>
+
+                <h2>
+                    Favoritos
+                </h2>
+
+                <p>
+                    Destinos que deseas visitar.
+                </p>
+
+            </div>
+
+            <div class="icono-header corazon">
+                ♥
+            </div>
+
+        </header>
+
+
+        <div
+            class="favoritos-vacio"
+            id="favoritosVacio"
+        >
+
+            <div class="icono-vacio">
+                ♡
+            </div>
+
+            <h3>
+                Aún no tienes favoritos
+            </h3>
+
+            <p>
+                Presiona el corazón de un destino para guardarlo aquí.
+            </p>
+
+            <button
+                class="boton-principal"
+                id="btnExplorarFavoritos"
+            >
+                EXPLORAR DESTINOS
+            </button>
+
+        </div>
+
+
+        <div
+            id="listaFavoritos"
+            class="lista-destinos"
+        >
+        </div>
+
+
+        <div class="espacio-menu"></div>
+
+
+        <nav class="menu-inferior">
+
+            <button class="menu-item" data-ir="inicio">
+                <span>🏠</span>
+                <small>Inicio</small>
+            </button>
+
+            <button class="menu-item" data-ir="explorar">
+                <span>🔍</span>
+                <small>Explorar</small>
+            </button>
+
+            <button class="menu-item activo" data-ir="favoritos">
+                <span>♥</span>
+                <small>Favoritos</small>
+            </button>
+
+            <button class="menu-item" data-ir="perfil">
+                <span>👤</span>
+                <small>Perfil</small>
+            </button>
+
+        </nav>
+
+    </section>
+
+
+    <!-- ===================================================== -->
+    <!-- 8. PERFIL -->
+    <!-- ===================================================== -->
+
+    <section class="pantalla perfil" id="pantallaPerfil">
+
+        <div class="perfil-superior">
+
+            <div class="avatar-grande">
+                <span id="perfilInicial">U</span>
+            </div>
+
+            <h2 id="perfilNombre">
+                Usuario
+            </h2>
+
+            <p id="perfilCorreo">
+                usuario@correo.com
+            </p>
+
+        </div>
+
+
+        <div class="estadisticas">
+
+            <div class="estadistica">
+
+                <span>♥</span>
+
+                <strong id="perfilCantidadFavoritos">
+                    0
+                </strong>
+
+                <small>
+                    Favoritos
+                </small>
+
+            </div>
+
+            <div class="estadistica">
+
+                <span>🗺️</span>
+
+                <strong>
+                    10
+                </strong>
+
+                <small>
+                    Destinos
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="seccion-perfil">
+
+            <h3>
+                Mi cuenta
+            </h3>
+
+
+            <div class="opcion-perfil">
+
+                <span class="opcion-icono">
+                    👤
+                </span>
+
+                <div>
+                    <small>Nombre</small>
+                    <strong id="perfilNombreDato"></strong>
+                </div>
+
+            </div>
+
+
+            <div class="opcion-perfil">
+
+                <span class="opcion-icono">
+                    ✉️
+                </span>
+
+                <div>
+                    <small>Correo electrónico</small>
+                    <strong id="perfilCorreoDato"></strong>
+                </div>
+
+            </div>
+
+
+            <button
+                class="opcion-perfil opcion-boton"
+                id="btnPerfilFavoritos"
+            >
+
+                <span class="opcion-icono">
+                    ♥
+                </span>
+
+                <div>
+                    <small>Mis lugares</small>
+                    <strong>Ver destinos favoritos</strong>
+                </div>
+
+                <span class="flecha">
+                    →
+                </span>
+
+            </button>
+
+        </div>
+
+
+        <button
+            class="boton-cerrar"
+            id="btnCerrarSesion"
+        >
+            CERRAR SESIÓN
+        </button>
+
+
+        <div class="espacio-menu"></div>
+
+
+        <nav class="menu-inferior">
+
+            <button class="menu-item" data-ir="inicio">
+                <span>🏠</span>
+                <small>Inicio</small>
+            </button>
+
+            <button class="menu-item" data-ir="explorar">
+                <span>🔍</span>
+                <small>Explorar</small>
+            </button>
+
+            <button class="menu-item" data-ir="favoritos">
+                <span>♡</span>
+                <small>Favoritos</small>
+            </button>
+
+            <button class="menu-item activo" data-ir="perfil">
+                <span>👤</span>
+                <small>Perfil</small>
+            </button>
+
+        </nav>
+
+    </section>
+
+</main>
+
+<script src="app.js"></script>
+
+</body>
+</html>
